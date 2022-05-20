@@ -15,4 +15,4 @@ $ pip install firebase-admin
 
 ## Setting Experimental Environment
 * 사용하는 네트워크의 IP 주소 확인
-* `main.py`의 `HOST`변수 값 IP 주고에 맞게 설정# ## ### # 
+* `main.py`의 `HOST`변수 값 IP 주소에 맞게 설정
