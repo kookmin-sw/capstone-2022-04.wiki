@@ -8,5 +8,5 @@ Here we explain how to set up the tag and attacker for your experimental environ
 
 ## Build
 ```bash
-$ 
+$ flutter run
 ```
